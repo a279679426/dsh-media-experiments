@@ -1,17 +1,24 @@
-# DSh 多媒体实验 / dsh-media-experiments
+# DSh · 视频帧分析实验
 
-简体中文 · [English](README.en.md)
+**简体中文** · [English](README.en.md)
 
-**整理本地多媒体帧处理和预览脚本。**
+用字符明暗预览一张画面的构图，再查看逐帧分析数据与浏览器渲染脚本如何组织。
 
-Local multimedia processing experiments.
+## 快速开始
 
-用于对比不同视觉处理步骤及输出形式。
+准备一张自己的图片，命名为 `frame.png`。示例只用 Python、NumPy 和 Pillow。
 
-## 项目入口
+```sh
+python -m pip install numpy pillow
+python ascii_view.py frame.png
+```
 
-[package.json](package.json)
+终端会显示灰度字符预览与颜色统计。换一张更亮的图片，比较亮度均值和字符分布。
 
-## 当前范围
+## 使用说明
 
-实验项目源码。
+完整渲染另需浏览器环境和本地素材。请先核对各脚本读取的文件名和输出目录。
+
+## 相关文件
+
+[ascii_view.py](ascii_view.py) · [analyze_frames.py](analyze_frames.py) · [frame_analysis.json](frame_analysis.json) · [render_seq.mjs](render_seq.mjs)
