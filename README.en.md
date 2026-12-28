@@ -17,7 +17,16 @@ python ascii_view.py frame.png
 
 The terminal shows a grayscale character preview and color statistics. Try a brighter frame and compare its mean brightness and character distribution.
 
+## Reproduce the grayscale test
+
+```sh
+python -c "from PIL import Image; Image.new('L', (96,30), 128).save('flat.pgm')"
+python ascii_view.py flat.pgm
+```
+
 ## Usage notes
+
+A 96 × 30 PGM filled with gray level 128 returned mean brightness 128 and mean RGB values of 128, 128, 128.
 
 Full rendering requires a browser environment and local media. Check the input filenames and output paths in each script first.
 

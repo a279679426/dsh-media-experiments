@@ -17,7 +17,16 @@ python ascii_view.py frame.png
 
 终端会显示灰度字符预览与颜色统计。换一张更亮的图片，比较亮度均值和字符分布。
 
+## 复现灰度样例
+
+```sh
+python -c "from PIL import Image; Image.new('L', (96,30), 128).save('flat.pgm')"
+python ascii_view.py flat.pgm
+```
+
 ## 使用说明
+
+输入 96 × 30、所有像素灰度为 128 的 PGM 文件，终端显示平均亮度 128，RGB 均值为 128、128、128。
 
 完整渲染另需浏览器环境和本地素材。请先核对各脚本读取的文件名和输出目录。
 
