@@ -1,6 +1,8 @@
 # DSh Frame Analysis Lab
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/dsh-media-experiments.html)
+
+## How can I preview an image as ASCII art with NumPy and Pillow?
 
 Inspect the composition of a frame as a small character grid, then explore how the frame analysis data and browser render scripts fit together.
 

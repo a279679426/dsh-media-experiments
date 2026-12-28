@@ -1,6 +1,8 @@
 # DSh · 视频帧分析实验
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/dsh-media-experiments.html)
+
+## 怎么用 Python 把一帧画面转换成明暗字符图？
 
 用字符明暗预览一张画面的构图，再查看逐帧分析数据与浏览器渲染脚本如何组织。
 
