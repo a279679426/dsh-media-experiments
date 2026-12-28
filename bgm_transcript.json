@@ -1,0 +1,109 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "small",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"text": {
+			"ctx": 448,
+			"state": 768,
+			"head": 12,
+			"layer": 12
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/root1/Desktop/短视频/models/ggml-small.bin",
+		"language": "auto",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4160
+			},
+			"text": "不要等我分手"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,080",
+				"to": "00:00:09,760"
+			},
+			"offsets": {
+				"from": 6080,
+				"to": 9760
+			},
+			"text": "你終於說出口我一宿命的心中"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,760",
+				"to": "00:00:13,600"
+			},
+			"offsets": {
+				"from": 9760,
+				"to": 13600
+			},
+			"text": "感到確定我心得比愛情萬年不夠"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,600",
+				"to": "00:00:17,520"
+			},
+			"offsets": {
+				"from": 13600,
+				"to": 17520
+			},
+			"text": "不讓你等太久 但不會讓你難受"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,520",
+				"to": "00:00:24,800"
+			},
+			"offsets": {
+				"from": 17520,
+				"to": 24800
+			},
+			"text": "你終於說出口你對我更敬意感受"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,800",
+				"to": "00:00:28,480"
+			},
+			"offsets": {
+				"from": 24800,
+				"to": 28480
+			},
+			"text": "不會因為我心得怪你會有所變動"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,480",
+				"to": "00:00:33,520"
+			},
+			"offsets": {
+				"from": 28480,
+				"to": 33520
+			},
+			"text": "若是你甭著冷手 我不會放太久"
+		}
+	]
+}
